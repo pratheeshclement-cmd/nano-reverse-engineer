@@ -1,0 +1,40 @@
+{
+  "name": "nre",
+  "version": "6.8.0",
+  "description": "Nano Reverse Engineer with agents, from app behavior down to native binaries.",
+  "author": {
+    "name": "pratheeshclement-cmd",
+    "url": "https://github.com/pratheeshclement-cmd"
+  },
+  "homepage": "https://github.com/pratheeshclement-cmd/nano-reverse-engineer/",
+  "repository": "https://github.com/pratheeshclement-cmd/nano-reverse-engineer",
+  "license": "MIT",
+  "keywords": [
+    "reverse-engineering",
+    "binary-analysis",
+    "decompiler",
+    "mcp-server"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.codex-plugin/mcp.json",
+  "interface": {
+    "displayName": "NRE",
+    "shortDescription": "Nano Reverse Engineer",
+    "longDescription": "Nano Reverse Engineer with agents, from app behavior down to native binaries.",
+    "developerName": "pratheeshclement-cmd",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/pratheeshclement-cmd/nano-reverse-engineer/",
+    "defaultPrompt": [
+      "Use NRE to explain how this binary implements a feature.",
+      "Use NRE to compare two versions of this application.",
+      "Use NRE to recover the sources from this JavaScript bundle."
+    ],
+    "composerIcon": "./assets/nre-plugin.png",
+    "logo": "./assets/nre-plugin.png"
+  }
+}
